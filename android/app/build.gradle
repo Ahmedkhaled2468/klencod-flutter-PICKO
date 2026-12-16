@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.picko.store"
+    namespace = "com.example.store"
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
@@ -19,9 +19,9 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.picko.store"
+        applicationId = "com.example.store"
         minSdk = 21
-        targetSdk = 33
+        targetSdk = 28
         versionCode = 1
         versionName = "1.0"
     }
